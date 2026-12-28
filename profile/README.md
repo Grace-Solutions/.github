@@ -30,9 +30,7 @@ Welcome to my GitHub profile. I’m a Senior Solutions Architect and Endpoint En
 * PowerShell
 * C#
 * .NET
-* Rust
 * Bash
-* Python
 * REST APIs
 * GitHub Actions and CI/CD
 * Infrastructure automation
@@ -42,7 +40,6 @@ Welcome to my GitHub profile. I’m a Senior Solutions Architect and Endpoint En
 
 * Linux administration
 * Docker and Docker Swarm
-* Kubernetes
 * Cloud-init
 * Proxmox VE
 * Proxmox Backup Server
@@ -61,9 +58,7 @@ Welcome to my GitHub profile. I’m a Senior Solutions Architect and Endpoint En
 * WireGuard
 * Tailscale
 * NetBird
-* IPsec
 * PKI and certificate automation
-* Smallstep `step-ca`
 * Cloudflare DNS
 * Zero-trust and overlay-network architecture
 

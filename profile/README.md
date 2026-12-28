@@ -129,3 +129,7 @@ I operate a multi-node lab environment used to design, build, and test productio
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alphaeus_Mote-0A66C2?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/alphaeusm/)
 
 Feel free to explore my repositories, open an issue, or reach out to discuss automation, endpoint management, infrastructure architecture, networking, or self-hosted technology.
+
+## 📫 Merged Pull Requests
+
+* NginxUI - Layer 7 Request Intelligence - (https://github.com/0xJacky/nginx-ui/pull/2333)
